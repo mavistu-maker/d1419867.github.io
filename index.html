@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="一個輕鬆有趣的校園戀愛互動故事，透過你的選擇決定故事走向與結局！">
+  <title>櫻花轉角 — 校園戀愛互動故事</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <div id="app">
+    <!-- 首頁 -->
+    <div id="title-screen" class="screen active">
+      <div class="card title-card">
+        <div class="logo">🌸</div>
+        <h1>櫻花轉角</h1>
+        <p class="subtitle">校園戀愛互動故事</p>
+        <div class="divider"></div>
+        <p class="intro">
+          開學第一天，一個轉角的意外相遇，<br>
+          將會如何改變你的校園生活？<br><br>
+          每一個選擇，都將引領你走向不同的命運。<br>
+          屬於你的故事，現在開始。
+        </p>
+        <button id="start-btn" class="btn btn-primary" onclick="startGame()">
+          ✨ 開始故事
+        </button>
+      </div>
+    </div>
+
+    <!-- 故事頁 -->
+    <div id="story-screen" class="screen">
+      <div class="card story-card">
+        <div class="progress-bar-container">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <div id="story-text" class="story-text"></div>
+        <div class="divider"></div>
+        <div id="choices" class="choices"></div>
+      </div>
+    </div>
+
+    <!-- 結局頁 -->
+    <div id="ending-screen" class="screen">
+      <div class="card ending-card">
+        <div id="ending-icon" class="ending-icon"></div>
+        <h2 id="ending-title" class="ending-title"></h2>
+        <div class="divider"></div>
+        <p id="ending-description" class="ending-description"></p>
+        <div id="ending-stats" class="ending-stats"></div>
+        <button class="btn btn-primary" onclick="restartGame()">
+          🔄 重新開始故事
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
